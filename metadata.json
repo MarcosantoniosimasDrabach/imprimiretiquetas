@@ -1,0 +1,6 @@
+{
+  "name": "Goldensky TSPL",
+  "description": "Controlador Bluetooth TSPL para impressoras térmicas GoldenSky GS-MTP265 com pré-visualização de etiqueta, código de barras EAN-13, fila de impressão e conversor de bitmap 1-bit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
